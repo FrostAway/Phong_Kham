@@ -1,0 +1,6 @@
+{
+  "name": "An Cốt Clinic — Phòng khám Chuyên khoa Cơ Xương Khớp",
+  "description": "Phòng khám chuyên khoa Cơ Xương Khớp & Phục hồi chức năng không phẫu thuật với đội ngũ bác sĩ đầu ngành, chẩn đoán chính xác và phác đồ trị liệu cá nhân hóa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
